@@ -1,4 +1,4 @@
-# Bits-Project-
+# CLI-Project-
 
 Graded Lab Assignment: Modules 1-4
 
